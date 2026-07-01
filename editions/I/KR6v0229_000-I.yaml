@@ -1,0 +1,17 @@
+canonical_identifier: bkk:krp/KR6v0229/i/v1/juan/0
+seq: 0
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+metadata:
+  title: 廣業寺造像碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0030.xml
+    old_id: I01n0030
+hash: sha256:cf467dbedce9bc6a8f2eb442ae0e830a4071b779cbbec43753062f29cbb595fb

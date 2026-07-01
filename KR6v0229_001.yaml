@@ -1,0 +1,19 @@
+canonical_identifier: bkk:krp/KR6v0229/i/v1/juan/1
+seq: 1
+front:
+  text: ''
+  hash: sha256:0000000000000000000000000000000000000000000000000000000000000000
+body:
+  text: 廣業寺大邑石像一區大魏永安三年歲次庚戌七月甲戌十一日夫大聖慈隆演化修導善業顯彰倉生咸慕曠代遵崇虛空無礙雖冥運不弔真容凝位是故釋生以啓權曜是以形教之興敷沾有氣之影念貌遺像但雙等規奉玄門幼染繢服巖嶽寄氣松石自慨剾返掌蹉跌又命如朝露仰勸師僧同學衣鉢四背減妻子之珍分於末代餘人咸自開悟建釋迦石像薩兩師子并天宮一區起永安功月十一日營訖妙體沖邃容貌澄相光曜邊外仰為皇帝陛下群遼百辟中宮內外師僧父母因緣眷屬善友知識逮及七世一切無邊衆生願沾速成正覺同斯福大像邑都唯那比丘道陰大像邑主前廣業寺主比丘慧雙率造比丘曇邃都督薛遠除智伐妻獨孤蒲斤薛伏蓋比丘使楊元輔王平周玩陶超董雍南陽趙崇篆飾太原王遵義文隸比丘曇圓供養時比丘道供養時雙供養時比丘道
+  hash: sha256:16d1292f292783c4421afa0ab4c63e0cac8af05a9ba414a2a4d47b06c400be73
+  markers:
+  - {type: 'cbeta:juan-start', offset: 0, content: 廣業寺造像碑, id: KR6v0229_I_001-juan-start, juan_n: '001', jhead: 廣業寺造像碑}
+metadata:
+  title: 廣業寺造像碑
+  edition:
+    short: i
+  source:
+    repository: cbeta
+    path: /home/chris/src/xml-p5/I/I01/I01n0030.xml
+    old_id: I01n0030
+hash: sha256:199be0509a489347ee0c077cfbd2cf3c2212d2ae8ea838246ba25c43be1a656e
