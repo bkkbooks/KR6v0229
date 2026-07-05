@@ -22,9 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0229_000.yaml, hash: 'sha256:cf467dbedce9bc6a8f2eb442ae0e830a4071b779cbbec43753062f29cbb595fb'}
-  - {seq: 1, filename: KR6v0229_001.yaml, hash: 'sha256:199be0509a489347ee0c077cfbd2cf3c2212d2ae8ea838246ba25c43be1a656e'}
+  - {seq: 1, filename: KR6v0229_001.yaml, hash: 'sha256:02d3d48cebc196e3808d2fbcf4ccc4b120767bfcf19fcc6751a83bc870e5252a'}
   markers:
-  - {seq: 1, role: markers, filename: assets/KR6v0229_001.markers.yaml, hash: 'sha256:dcee79ed3873af24da6d36f11d1f66fe3ee9978034e03a20925d09114e9082b2'}
+  - {seq: 0, role: markers, filename: assets/KR6v0229_000.markers.yaml, hash: 'sha256:1ad79ab7f1c3ab476d59b7ca2413fcdb727f0f7957ccd6cf427b7efd29f10820'}
+  - {seq: 1, role: markers, filename: assets/KR6v0229_001.markers.yaml, hash: 'sha256:a878b7203838dc50b9dc877b0e3b93f447514b14a08ad86a27e4289d6b41107a'}
 table_of_contents:
 - ref:
     seq: 1
@@ -36,7 +37,4 @@ table_of_contents:
   label: 廣業寺造像碑
   type: juan
   level: 1
-hash: sha256:a9e7514acb3f9f7aaca601cbb2baba2aa479c33616cad1ea36b0124f001b3b21
-mappings:
-- canonical_identifier: bkk:mapping/variant-fold-v1
-  hash: sha256:366e8ec95655b72d3205b878dc416602f82ff8a6b5dd240168f5ee5a7c65a61e
+hash: sha256:18ce8c16b6b63822bafc88b1a87faa8963f5a8085acc578736c807d01d633f7b
