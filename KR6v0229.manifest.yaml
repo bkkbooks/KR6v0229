@@ -2,7 +2,7 @@ canonical_identifier: bkk:krp/KR6v0229/v1
 canonical_location: https://kanripo.org/bkk/KR6v0229/v1
 canonical_set:
   identifier: bkk:charset/cjk-v1
-  hash: sha256:7cf5854f9b7b99617990762b56ca5289dd34e1992baf324bb7716157d9a4b2ee
+  hash: sha256:37995e65f5e6cdc8cfbc980fea50ec86663e3e7de950809f7e37f003754b3227
 metadata:
   title: 廣業寺造像碑
   identifiers:
@@ -22,10 +22,10 @@ editions:
 assets:
   parts:
   - {seq: 0, filename: KR6v0229_000.yaml, hash: 'sha256:cf467dbedce9bc6a8f2eb442ae0e830a4071b779cbbec43753062f29cbb595fb'}
-  - {seq: 1, filename: KR6v0229_001.yaml, hash: 'sha256:02d3d48cebc196e3808d2fbcf4ccc4b120767bfcf19fcc6751a83bc870e5252a'}
+  - {seq: 1, filename: KR6v0229_001.yaml, hash: 'sha256:199be0509a489347ee0c077cfbd2cf3c2212d2ae8ea838246ba25c43be1a656e'}
   markers:
   - {seq: 0, role: markers, filename: assets/KR6v0229_000.markers.yaml, hash: 'sha256:1ad79ab7f1c3ab476d59b7ca2413fcdb727f0f7957ccd6cf427b7efd29f10820'}
-  - {seq: 1, role: markers, filename: assets/KR6v0229_001.markers.yaml, hash: 'sha256:a878b7203838dc50b9dc877b0e3b93f447514b14a08ad86a27e4289d6b41107a'}
+  - {seq: 1, role: markers, filename: assets/KR6v0229_001.markers.yaml, hash: 'sha256:8077398954f987a7fe7ac5a8395a17fd9033408daba3ebc7ba76f41b5f755527'}
 table_of_contents:
 - ref:
     seq: 1
@@ -37,4 +37,7 @@ table_of_contents:
   label: 廣業寺造像碑
   type: juan
   level: 1
-hash: sha256:18ce8c16b6b63822bafc88b1a87faa8963f5a8085acc578736c807d01d633f7b
+hash: sha256:97ad4a6cb346bcb5dde4b6d15bab49a011feaca6e4f00ad1059408709b34bf8e
+mappings:
+- canonical_identifier: bkk:mapping/variant-fold-v1
+  hash: sha256:9bc9a4233a10ab6fe6494b31262c157187fd580f02a97cad91be81ccd48f7a20
